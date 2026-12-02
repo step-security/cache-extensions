@@ -3,8 +3,8 @@
 <h1 align="center">Cache PHP extensions in GitHub Actions</h1>
 
 <p align="center">
-  <a href="https://github.com/step-security/cache-extensions" title="Cache PHP extensions in GitHub Actions"><img alt="GitHub Actions status" src="https://github.com/step-security/cache-extensions/workflows/Node%20test%20workflow/badge.svg"></a>
-  <a href="https://github.com/step-security/cache-extensions/blob/master/LICENSE" title="license"><img alt="LICENSE" src="https://img.shields.io/badge/license-MIT-428f7e.svg?logo=open%20source%20initiative&logoColor=white&labelColor=555555"></a>
+  <a href="https://github.com/step-security/shivammathur-cache-extensions" title="Cache PHP extensions in GitHub Actions"><img alt="GitHub Actions status" src="https://github.com/step-security/shivammathur-cache-extensions/workflows/Node%20test%20workflow/badge.svg"></a>
+  <a href="https://github.com/step-security/shivammathur-cache-extensions/blob/master/LICENSE" title="license"><img alt="LICENSE" src="https://img.shields.io/badge/license-MIT-428f7e.svg?logo=open%20source%20initiative&logoColor=white&labelColor=555555"></a>
   <a href="#tada-php-support" title="PHP Versions Supported"><img alt="PHP Versions Supported" src="https://img.shields.io/badge/php-5.3%20to%208.7-777bb3.svg?logo=php&logoColor=white&labelColor=555555"></a>
 </p>
 
@@ -121,7 +121,7 @@ See [action.yml](action.yml "Metadata for this GitHub Action") and usage below f
 ```yaml
 - name: Setup cache environment
   id: extcache
-  uses: step-security/cache-extensions@v1
+  uses: step-security/shivammathur-cache-extensions@v1
   with:
     php-version: ${{ matrix.php-versions }}
     extensions: ${{ env.extensions }}
@@ -153,7 +153,7 @@ jobs:
 
     - name: Setup cache environment
       id: extcache
-      uses: step-security/cache-extensions@v1
+      uses: step-security/shivammathur-cache-extensions@v1
       with:
         php-version: ${{ matrix.php-versions }}
         extensions: ${{ env.extensions }}
@@ -188,8 +188,8 @@ If you set up both `TS` and `NTS` PHP versions in your workflow, please add `${{
 
 ## :scroll: License
 
-The code and documentation in this project are under the [MIT License](LICENSE "License for step-security/cache-extensions"). This project has multiple [dependencies](https://github.com/step-security/cache-extensions/network/dependencies "Dependencies for this PHP Action"). Their licenses can be found in their respective repositories.
+The code and documentation in this project are under the [MIT License](LICENSE "License for step-security/shivammathur-cache-extensions").
 
 ## :package: Dependencies
 
-- [Node.js dependencies](https://github.com/step-security/cache-extensions/network/dependencies "Node.js dependencies")
+- [Node.js dependencies](https://github.com/step-security/shivammathur-cache-extensions/network/dependencies "Node.js dependencies")

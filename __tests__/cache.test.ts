@@ -75,7 +75,7 @@ type TestDirs = {
 };
 
 function createTestDirs(): TestDirs {
-  const root = mkdtempSync(join(tmpdir(), 'cache-extensions-'));
+  const root = mkdtempSync(join(tmpdir(), 'shivammathur-cache-extensions-'));
   const runnerTemp = join(root, 'runner-temp');
   const toolCache = join(root, 'tool-cache');
 

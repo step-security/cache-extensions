@@ -35,7 +35,7 @@ describe('Utils tests', () => {
   let runnerTemp: string;
 
   beforeEach(() => {
-    runnerTemp = mkdtempSync(join(tmpdir(), 'cache-extensions-utils-'));
+    runnerTemp = mkdtempSync(join(tmpdir(), 'shivammathur-cache-extensions-utils-'));
     process.env['RUNNER_TEMP'] = runnerTemp;
   });
 
