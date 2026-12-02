@@ -1,0 +1,15 @@
+[[IgnoredVulns]]
+id = "GHSA-ghv9-86vm-4v8m"
+reason = "cross-spawn is a transitive dev-only dependency (eslint/jest/ts-jest). Not reachable from dist/index.js at runtime."
+
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+reason = "glob 10.x reaches us only via ts-jest -> test-exclude (dev-only). Not reachable from dist/index.js at runtime."
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+reason = "glob 13.x reaches us only via jest -> @jest/reporters (dev-only). Not reachable from dist/index.js at runtime."
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "DoS via attacker-controlled glob pattern amplification. Runtime copy (10.2.6) is pulled via @actions/cache -> @actions/glob, but we pass a single hardcoded path (join($RUNNER_TOOL_CACHE, 'deps')) — no user-supplied glob pattern reaches minimatch, so the vulnerable code path is unreachable."
